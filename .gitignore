@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment cache
+.venv/
+venv/
+ENV/
+
+# Azure Functions local configurations (prevent secret leaks)
+local.settings.json
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
